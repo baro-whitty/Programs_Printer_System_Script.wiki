@@ -1,0 +1,5 @@
+Welcome to the Programs_Printer_System_Script wiki! WIKI TURKEY: Merhaba, bugün Programs_system_script Ne İŞE Yarıyor Onu Anlatacağım.
+Programs_Printer_System_script Programlarınıza Yazıcı Sistemi Ekler, Ama Programda (Printer) Diye Bir Seçenek Çıkmaz Eğer Programınızı Power Shell İle Açıp
+"Start.Script(type="printer" Screen="Mono" Files.dector.generator());" yazarsanız olur ama bir çok arkadaş da olmayabilir çünkü (Screen="Mono") kısmında kodlara bakarsanız farklı bir mono sürümünün olduğunu göreceksiniz. WIKI ENGILISH (TRANSLATED): Hello, today I will explain what Programs_system_script does.
+Programs_Printer_System_script Adds Printer System To Your Programs, But If There Is No Option As In Program (Printer), Open Your Program With Power Shell
+"Start.Script(type="printer" Screen="Mono" Files.dector.generator());" If you write it, it will happen, but there may not be many friends because if you look at the codes in the (Screen="Mono") section, you will see that there is a different mono version.
